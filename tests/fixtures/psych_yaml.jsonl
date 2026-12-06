@@ -1,0 +1,95 @@
+{"in":"Foo#bar","report":"---\n- context: C\n  message: Foo#bar\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - Foo#bar\n"}
+{"in":"y","report":"---\n- context: C\n  message: \"y\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"y\"\n"}
+{"in":"./x","report":"---\n- context: C\n  message: \"./x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"./x\"\n"}
+{"in":"","report":"---\n- context: C\n  message: ''\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - ''\n"}
+{"in":"Foo#[]","report":"---\n- context: C\n  message: Foo#[]\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - Foo#[]\n"}
+{"in":"-x","report":"---\n- context: C\n  message: \"-x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"-x\"\n"}
+{"in":"a: b","report":"---\n- context: C\n  message: 'a: b'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'a: b'\n"}
+{"in":"a #b","report":"---\n- context: C\n  message: 'a #b'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'a #b'\n"}
+{"in":"1","report":"---\n- context: C\n  message: '1'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '1'\n"}
+{"in":"true","report":"---\n- context: C\n  message: 'true'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'true'\n"}
+{"in":"~","report":"---\n- context: C\n  message: \"~\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"~\"\n"}
+{"in":"null","report":"---\n- context: C\n  message: 'null'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'null'\n"}
+{"in":":sym","report":"---\n- context: C\n  message: \":sym\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \":sym\"\n"}
+{"in":"%x","report":"---\n- context: C\n  message: \"%x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"%x\"\n"}
+{"in":"@x","report":"---\n- context: C\n  message: \"@x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"@x\"\n"}
+{"in":"!x","report":"---\n- context: C\n  message: \"!x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"!x\"\n"}
+{"in":"tab\tx","report":"---\n- context: C\n  message: \"tab\\tx\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"tab\\tx\"\n"}
+{"in":"nl\nx","report":"---\n- context: C\n  message: |-\n    nl\n    x\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - |-\n      nl\n      x\n"}
+{"in":"nl\n","report":"---\n- context: C\n  message: 'nl\n\n    '\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'nl\n\n      '\n"}
+{"in":"emoji 😀","report":"---\n- context: C\n  message: \"emoji \\U0001F600\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"emoji \\U0001F600\"\n"}
+{"in":"日本","report":"---\n- context: C\n  message: 日本\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 日本\n"}
+{"in":" lead","report":"---\n- context: C\n  message: \" lead\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \" lead\"\n"}
+{"in":"trail ","report":"---\n- context: C\n  message: 'trail '\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'trail '\n"}
+{"in":"a  b","report":"---\n- context: C\n  message: a  b\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - a  b\n"}
+{"in":"STDIN","report":"---\n- context: C\n  message: STDIN\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - STDIN\n"}
+{"in":"Yes","report":"---\n- context: C\n  message: 'Yes'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'Yes'\n"}
+{"in":"NO","report":"---\n- context: C\n  message: 'NO'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'NO'\n"}
+{"in":"on","report":"---\n- context: C\n  message: 'on'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'on'\n"}
+{"in":"1.5","report":"---\n- context: C\n  message: '1.5'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '1.5'\n"}
+{"in":"0o7","report":"---\n- context: C\n  message: 0o7\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 0o7\n"}
+{"in":"0x1f","report":"---\n- context: C\n  message: '0x1f'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '0x1f'\n"}
+{"in":"2001-01-01","report":"---\n- context: C\n  message: '2001-01-01'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '2001-01-01'\n"}
+{"in":"12:30","report":"---\n- context: C\n  message: '12:30'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '12:30'\n"}
+{"in":"1_000","report":"---\n- context: C\n  message: '1_000'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '1_000'\n"}
+{"in":"---","report":"---\n- context: C\n  message: \"---\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"---\"\n"}
+{"in":"...","report":"---\n- context: C\n  message: \"...\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"...\"\n"}
+{"in":"a,b","report":"---\n- context: C\n  message: a,b\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - a,b\n"}
+{"in":"a[b]","report":"---\n- context: C\n  message: a[b]\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - a[b]\n"}
+{"in":"{a}","report":"---\n- context: C\n  message: \"{a}\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"{a}\"\n"}
+{"in":"?x","report":"---\n- context: C\n  message: \"?x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"?x\"\n"}
+{"in":"? x","report":"---\n- context: C\n  message: \"? x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"? x\"\n"}
+{"in":"x?","report":"---\n- context: C\n  message: x?\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - x?\n"}
+{"in":"x:","report":"---\n- context: C\n  message: 'x:'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'x:'\n"}
+{"in":"-","report":"---\n- context: C\n  message: \"-\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"-\"\n"}
+{"in":"--x","report":"---\n- context: C\n  message: \"--x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"--x\"\n"}
+{"in":"<<","report":"---\n- context: C\n  message: !!str '<<'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - !!str '<<'\n"}
+{"in":"=","report":"---\n- context: C\n  message: \"=\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"=\"\n"}
+{"in":"==","report":"---\n- context: C\n  message: \"==\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"==\"\n"}
+{"in":"+@","report":"---\n- context: C\n  message: \"+@\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"+@\"\n"}
+{"in":"foo.rb","report":"---\n- context: C\n  message: foo.rb\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - foo.rb\n"}
+{"in":"lib/foo.rb","report":"---\n- context: C\n  message: lib/foo.rb\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - lib/foo.rb\n"}
+{"in":"09","report":"---\n- context: C\n  message: '09'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '09'\n"}
+{"in":"1,000","report":"---\n- context: C\n  message: '1,000'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '1,000'\n"}
+{"in":".5","report":"---\n- context: C\n  message: \".5\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \".5\"\n"}
+{"in":"+.inf","report":"---\n- context: C\n  message: \"+.inf\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"+.inf\"\n"}
+{"in":"2001-01-01 10:00:00","report":"---\n- context: C\n  message: '2001-01-01 10:00:00'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '2001-01-01 10:00:00'\n"}
+{"in":"a\n\n","report":"---\n- context: C\n  message: \"a\\n\\n\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"a\\n\\n\"\n"}
+{"in":"\nlead","report":"---\n- context: C\n  message: |2-\n\n    lead\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - |2-\n\n      lead\n"}
+{"in":"a\n b","report":"---\n- context: C\n  message: |-\n    a\n     b\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - |-\n      a\n       b\n"}
+{"in":"quote\"s","report":"---\n- context: C\n  message: quote\"s\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - quote\"s\n"}
+{"in":"back\\slash","report":"---\n- context: C\n  message: back\\slash\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - back\\slash\n"}
+{"in":"it's","report":"---\n- context: C\n  message: it's\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - it's\n"}
+{"in":"x\r","report":"---\n- context: C\n  message: \"x\\r\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"x\\r\"\n"}
+{"in":"été","report":"---\n- context: C\n  message: été\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - été\n"}
+{"in":"","report":"---\n- context: C\n  message: \"\\N\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"\\N\"\n"}
+{"in":"﻿bom","report":"---\n- context: C\n  message: \"\\uFEFFbom\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"\\uFEFFbom\"\n"}
+{"in":"a'b: c","report":"---\n- context: C\n  message: 'a''b: c'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'a''b: c'\n"}
+{"in":"calls 'foo(a: 1)' 2 times","report":"---\n- context: C\n  message: 'calls ''foo(a: 1)'' 2 times'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'calls ''foo(a: 1)'' 2 times'\n"}
+{"in":"has the name 'x'","report":"---\n- context: C\n  message: has the name 'x'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - has the name 'x'\n"}
+{"in":"doesn't depend on instance state (maybe move it to another class?)","report":"---\n- context: C\n  message: doesn't depend on instance state (maybe move it to another class?)\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - doesn't depend on instance state (maybe move it to another class?)\n"}
+{"in":"calls '@a.b(c, d) + e.f(g)' and then some other long text with many words inside that is quite long indeed","report":"---\n- context: C\n  message: calls '@a.b(c, d) + e.f(g)' and then some other long text with many words\n    inside that is quite long indeed\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - calls '@a.b(c, d) + e.f(g)' and then some other long text with many words inside\n      that is quite long indeed\n"}
+{"in":"tests 'a #{b}' at least 3 times","report":"---\n- context: C\n  message: 'tests ''a #{b}'' at least 3 times'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'tests ''a #{b}'' at least 3 times'\n"}
+{"in":"nul\u0000x","report":"---\n- context: C\n  message: \"nul\\0x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"nul\\0x\"\n"}
+{"in":"esc\u001b","report":"---\n- context: C\n  message: \"esc\\e\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"esc\\e\"\n"}
+{"in":"\"quoted\" start","report":"---\n- context: C\n  message: '\"quoted\" start'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '\"quoted\" start'\n"}
+{"in":"'single' start","report":"---\n- context: C\n  message: \"'single' start\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"'single' start\"\n"}
+{"in":"-1","report":"---\n- context: C\n  message: \"-1\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"-1\"\n"}
+{"in":"0","report":"---\n- context: C\n  message: '0'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - '0'\n"}
+{"in":"f","report":"---\n- context: C\n  message: f\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - f\n"}
+{"in":"off","report":"---\n- context: C\n  message: 'off'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'off'\n"}
+{"in":"Null","report":"---\n- context: C\n  message: 'Null'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'Null'\n"}
+{"in":"NULL","report":"---\n- context: C\n  message: 'NULL'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'NULL'\n"}
+{"in":"nil","report":"---\n- context: C\n  message: nil\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - nil\n"}
+{"in":"|x","report":"---\n- context: C\n  message: \"|x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"|x\"\n"}
+{"in":">x","report":"---\n- context: C\n  message: \">x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \">x\"\n"}
+{"in":"*x","report":"---\n- context: C\n  message: \"*x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"*x\"\n"}
+{"in":"&x","report":"---\n- context: C\n  message: \"&x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"&x\"\n"}
+{"in":"`x","report":"---\n- context: C\n  message: \"`x\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"`x\"\n"}
+{"in":"x # y","report":"---\n- context: C\n  message: 'x # y'\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - 'x # y'\n"}
+{"in":"x#y","report":"---\n- context: C\n  message: x#y\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - x#y\n"}
+{"in":"[x]","report":"---\n- context: C\n  message: \"[x]\"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"[x]\"\n"}
+{"in":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","report":"---\n- context: C\n  message: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n"}
+{"in":"word word word word word word word word word word word word word word word word word word word word","report":"---\n- context: C\n  message: word word word word word word word word word word word word word word word\n    word word word word word\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - word word word word word word word word word word word word word word word word\n      word word word word\n"}
+{"in":"   ","report":"---\n- context: C\n  message: \"   \"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"   \"\n"}
+{"in":"a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc a\tb\tc ","report":"---\n- context: C\n  message: \"a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc\n    a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc \"\n  lines:\n  - 1\n","todo":"---\ndetectors:\n  X:\n    exclude:\n    - \"a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc\n      a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc a\\tb\\tc \"\n"}

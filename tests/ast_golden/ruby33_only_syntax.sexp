@@ -1,0 +1,1 @@
+(begin@1:0-32 (block@1:0-14 (send@1:0-3 nil :"foo") (args@1:6-9 (arg@1:7-8 :"x")) (send@1:10-12 nil :"it")) (send@2:15-20 (send@2:15-16 nil :"a") :"[]" (block_pass@2:17-19 (send@2:18-19 nil :"b"))) (send@3:21-32 (send@3:21-22 nil :"a") :"[]=" (hash@3:23-27 (pair@3:23-27 (sym@3:23-24 :"k") (int@3:26-27 1))) (int@3:31-32 2)))

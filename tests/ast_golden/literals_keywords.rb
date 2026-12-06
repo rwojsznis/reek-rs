@@ -1,0 +1,10 @@
+nil
+true
+false
+self
+__FILE__
+__LINE__
+__ENCODING__
+__method__
+?a
+?\n

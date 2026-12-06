@@ -1,0 +1,1 @@
+(begin@1:0-68 (nil@1:0-3) (true@2:4-8) (false@3:9-14) (self@4:15-19) (str@5:20-28 "literals_keywords.rb") (int@6:29-37 6) (const@7:38-50 (const@0:0-0 nil :"Encoding") :"UTF_8") (send@8:51-61 nil :"__method__") (str@9:62-64 "a") (str@10:65-68 "\n"))

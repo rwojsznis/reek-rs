@@ -1,0 +1,11 @@
+(module@1:0-292 (const@1:7-8 nil :"M") (class@3:23-288 (const@3:29-30 nil :"C") nil (begin@5:58-282 (def@5:58-144 :"initialize" (args@5:72-105 (arg@5:73-74 :"a") (arg@6:103-104 :"b")) (ivasgn@7:121-127 :"@a" (lvar@7:126-127 :"a"))) (send@10:150-157 nil :"private") (def@13:182-282 :"helper" (args@0:0-0) (if@14:199-265 (send@14:202-203 nil :"x") (send@15:219-220 nil :"y") (send@17:254-255 nil :"z"))))))
+c class@3:23-288 ["# about C"]
+c def@5:58-144 ["# about initialize"]
+c arg@5:73-74 ["# first"]
+c arg@6:103-104 ["# second"]
+c lvar@7:126-127 ["# assign"]
+c def@13:182-282 ["# about helper"]
+c if@14:199-265 ["# end if"]
+c send@14:202-203 ["# cond"]
+c send@15:219-220 ["# then"]
+c send@17:254-255 ["# else"]

@@ -1,0 +1,13 @@
+a, b = 1, 2
+a, *b = c
+*a, b = c
+a, = b
+(a, b), c = d
+a, (b, *c), d = e
+a.b, c[1] = 1, 2
+@a, $b, @@c, D = 1
+a, b = *c
+a, * = b
+(a, b) = c
+A::B, ::C = 1, 2
+a, b = b, a
